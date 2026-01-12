@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OCC247 – Useful Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      padding: 40px;
+      text-align: center;
+    }
+    h1 {
+      color: #1f2937;
+    }
+    .links {
+      max-width: 500px;
+      margin: 30px auto;
+    }
+    a {
+      display: block;
+      margin: 15px 0;
+      padding: 15px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    a:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>OCC247 – Resources</h1>
+
+  <div class="links">
+    <a href="https://calendly.com/pamela-occ247/30min">🔗 Link One</a>
+    <a href="https://calendly.com/adelaide-occ247/30min?back=1&month=2026-01">🔗 Link Two</a>
+    <a href="https://calendly.com/occ247/30-minutes-call"_blank">🔗 Link Three</a>
+  </div>
+
+</body>
+</html>
