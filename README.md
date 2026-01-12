@@ -1,2 +1,2 @@
-# links
-Please choose 1 of the Calendlys to book your meeting
+# 30 minutes meeting
+Please choose a Calendly to book a 30 minutes meeting
